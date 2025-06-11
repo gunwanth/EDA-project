@@ -4,6 +4,8 @@ import numpy as np
 import plotly.express as px
 import hashlib
 from EDA import (
+import utils.transport
+import utils.session
     convert_data_types, detect_data_type_issues, datetime_feature_engineering,
     text_preprocessing, knn_imputation, interpolation_imputation, regression_imputation,
     target_encoding, frequency_encoding, feature_selection, transform_features,
